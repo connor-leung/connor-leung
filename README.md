@@ -2,7 +2,7 @@
  
 Computer Engineering @ Queen's University · Prev. SWE @ Microsoft, IBM, TELUS Digital
  
-**Looking for new-grad 2027 software engineering roles.**
+**Seeking for new-grad 2027 software engineering roles.**
  
 [![Portfolio](https://img.shields.io/badge/connorleung.com-000000?style=flat-square&logo=safari&logoColor=white)](https://connorleung.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/connorleung/)
